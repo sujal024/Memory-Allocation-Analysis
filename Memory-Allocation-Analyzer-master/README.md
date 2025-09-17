@@ -11,15 +11,3 @@ The analyzer gives all the information of all variables like where the variables
 - gives the datatype of variables
 - Shows of memory usage of each variable 
 
-## Usage
-Run the analyzer with the following command:
-
-1.
-```bash
-g++ main.cpp function.cpp -o program
-```
-
-2.
-```bash
-./program
-```
