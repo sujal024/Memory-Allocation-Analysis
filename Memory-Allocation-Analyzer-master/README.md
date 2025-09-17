@@ -11,16 +11,6 @@ The analyzer gives all the information of all variables like where the variables
 - gives the datatype of variables
 - Shows of memory usage of each variable 
 
-## Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Catalyst20104/Memory-Allocation-Analyzer.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd Memory-Allocation-Analyzer
-   ```
-
 ## Usage
 Run the analyzer with the following command:
 
